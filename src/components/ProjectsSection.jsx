@@ -8,7 +8,7 @@ const projects = [
       "Booking doctor appointments with JWT authentication and Razorpay payment gateway integration.",
     image: "/projects/project1.png",
     tags: ["React", "Node.js", "Express", "MongoDB", "Razorpay"],
-    demoUrl: "https://your-live-demo-link.com",
+    demoUrl: "https://appointment-booking-frontend-gqr5.onrender.com",
     githubUrl: "https://github.com/Dhiraj-8969/Doctor-Appointment-Booking-System",
   },
   {
@@ -18,7 +18,7 @@ const projects = [
       "College complaint management system with role-based access, real-time status updates, and admin dashboard.",
     image: "/projects/project2.png",
     tags: ["React", "Node.js", "Express", "MongoDB", "TailwindCSS"],
-    demoUrl: "https://your-live-demo-link.com",
+    demoUrl: "https://college-complaints-frontend.onrender.com",
     githubUrl: "https://github.com/Dhiraj-8969/college_Complints_center",
   },
   { 
